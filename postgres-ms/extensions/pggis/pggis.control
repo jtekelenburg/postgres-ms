@@ -1,0 +1,5 @@
+comment = 'Postgres-MS spatial compatibility helpers backed by PostGIS'
+default_version = '0.1.0'
+requires = 'postgis'
+relocatable = false
+schema = 'pggis'
