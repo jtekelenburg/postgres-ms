@@ -1,0 +1,75 @@
+{
+  "profile": "babelfish-6.1.0-pg18.4",
+  "postgresql": "18.4",
+  "babelfish": "6.1.0",
+  "sources": [
+    {
+      "path": "upstream/babelfish-engine",
+      "url": "https://github.com/babelfish-for-postgresql/postgresql_modified_for_babelfish.git",
+      "tag": "BABEL_6_1_0__PG_18_4",
+      "commit": "afb1ad079d2db9302e01a78bd7d3bab0a4229d9f",
+      "required": [
+        "configure",
+        "src/include/postgres.h",
+        "COPYRIGHT"
+      ]
+    },
+    {
+      "path": "upstream/babelfish-extensions",
+      "url": "https://github.com/babelfish-for-postgresql/babelfish_extensions.git",
+      "tag": "BABEL_6_1_0",
+      "commit": "462668e806c9d33857cbe749ed185a7be9be42e5",
+      "required": [
+        "LICENSE.Apache2",
+        "LICENSE.PostgreSQL",
+        "contrib/README.md",
+        "contrib/babelfishpg_common/Makefile",
+        "contrib/babelfishpg_money/Makefile",
+        "contrib/babelfishpg_tsql/Makefile",
+        "contrib/babelfishpg_tds/Makefile"
+      ]
+    }
+  ],
+  "bundle": {
+    "release": "https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/releases/tag/BABEL_6_1_0__PG_18_4",
+    "url": "https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/releases/download/BABEL_6_1_0__PG_18_4/BABEL_6_1_0__PG_18_4.tar.gz",
+    "filename": "BABEL_6_1_0__PG_18_4.tar.gz",
+    "size": 48741239,
+    "sha256": "2c30b44951561202abd52508878150df15168470fb49622380e98cd2cd44309c"
+  },
+  "optional_sources": [
+    {
+      "path": "upstream/pg-cron",
+      "url": "https://github.com/citusdata/pg_cron.git",
+      "tag": "v1.6.8",
+      "commit": "5cedfa472ccc83567aa23ec645925ed8489a7797",
+      "required": [
+        "LICENSE",
+        "Makefile",
+        "pg_cron.control"
+      ]
+    },
+    {
+      "path": "upstream/tds-fdw",
+      "url": "https://github.com/tds-fdw/tds_fdw.git",
+      "tag": "v2.0.6",
+      "commit": "15d8d5179a853cc07de67b4ea1366c12d5d1a0c9",
+      "required": [
+        "LICENSE",
+        "Makefile",
+        "tds_fdw.control"
+      ]
+    },
+    {
+      "path": "upstream/compass",
+      "url": "https://github.com/babelfish-for-postgresql/babelfish_compass.git",
+      "tag": "v.2026-09",
+      "commit": "0923dbd6337dbd416788fce1da2e25fd2162c0ef",
+      "required": [
+        "LICENSE",
+        "NOTICE",
+        "pom.xml"
+      ]
+    }
+  ]
+}

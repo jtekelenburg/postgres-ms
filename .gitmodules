@@ -1,0 +1,15 @@
+[submodule "postgres-ms/upstream/babelfish-engine"]
+	path = postgres-ms/upstream/babelfish-engine
+	url = https://github.com/babelfish-for-postgresql/postgresql_modified_for_babelfish.git
+[submodule "postgres-ms/upstream/babelfish-extensions"]
+	path = postgres-ms/upstream/babelfish-extensions
+	url = https://github.com/babelfish-for-postgresql/babelfish_extensions.git
+[submodule "postgres-ms/upstream/pg-cron"]
+	path = postgres-ms/upstream/pg-cron
+	url = https://github.com/citusdata/pg_cron.git
+[submodule "postgres-ms/upstream/tds-fdw"]
+	path = postgres-ms/upstream/tds-fdw
+	url = https://github.com/tds-fdw/tds_fdw.git
+[submodule "postgres-ms/upstream/compass"]
+	path = postgres-ms/upstream/compass
+	url = https://github.com/babelfish-for-postgresql/babelfish_compass.git
